@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(238, 128, 238);
+    font-family: sans-serif;
+    color: palegoldenrod;
+    text-shadow: 2px 1px black;
+}
+img{
+    width: 50%;
+    height: 50vh;    
+    padding: 16px;
+    background-color: white;
+    border: 4px solid black;
+}
